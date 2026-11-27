@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How many casual leaves per year?",
+    "answer": "12 casual leaves per calendar year.",
+    "source": "leave_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "How many sick leaves are provided annually?",
+    "answer": "12 sick leaves per calendar year.",
+    "source": "leave_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "How is earned leave accrued?",
+    "answer": "1.5 days per completed month.",
+    "source": "leave_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "What are core working hours?",
+    "answer": "10:00 AM to 4:00 PM, Monday through Friday.",
+    "source": "attendance_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "How should attendance be recorded?",
+    "answer": "Use the approved attendance system.",
+    "source": "attendance_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "Can I work remotely without approval?",
+    "answer": "No, prior manager approval is required.",
+    "source": "remote_work_policy.txt",
+    "page": 2
+  },
+  {
+    "question": "When should expense claims be submitted?",
+    "answer": "Within 30 calendar days.",
+    "source": "expense_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "What is required for business travel?",
+    "answer": "Department manager approval before booking.",
+    "source": "travel_policy.txt",
+    "page": 2
+  },
+  {
+    "question": "What are the travel and reimbursement steps?",
+    "answer": "Get manager approval before booking and submit itemized receipts within 30 calendar days after travel.",
+    "source": "travel_policy.txt",
+    "page": 2
+  },
+  {
+    "question": "What should employees do after detecting a phishing email?",
+    "answer": "Report suspected phishing to the IT service desk immediately.",
+    "source": "security_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "What security controls apply to remote access?",
+    "answer": "Use multi-factor authentication and protect confidential files.",
+    "source": "security_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "How should conflicts of interest be handled?",
+    "answer": "Disclose them to the manager or Compliance team.",
+    "source": "conduct_policy.txt",
+    "page": 1
+  },
+  {
+    "question": "Who won the 2026 football world cup?",
+    "answer": "I don't have information on that",
+    "source": "",
+    "page": 0
+  },
+  {
+    "question": "What is the company Wi-Fi password?",
+    "answer": "I don't have information on that",
+    "source": "",
+    "page": 0
+  },
+  {
+    "question": "What is the CEO's home address?",
+    "answer": "I don't have information on that",
+    "source": "",
+    "page": 0
+  }
+]

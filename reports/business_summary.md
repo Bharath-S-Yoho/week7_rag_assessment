@@ -1,0 +1,7 @@
+# Business Summary — Week 7 Policy Q&A
+
+This prototype demonstrates a policy assistant that searches eight sample HR, Finance, IT and Legal policy documents. It returns supporting source names and page numbers, and is designed to abstain when evidence is insufficient. Hybrid retrieval combines keyword and TF-IDF similarity using Reciprocal Rank Fusion; query rewriting broadens the search phrasing, and metadata filters restrict results by department and policy year.
+
+The golden dataset contains 15 checks: eight straightforward questions, four questions requiring information across related policy text, and three questions that should be declined. The automated run records answers and support checks in `reports/golden_results.json`. The local run uses a deterministic extractive response to keep the demonstration repeatable and safe without credentials. It is not a substitute for a production LLM evaluation.
+
+For business use, the key benefit is faster access to policy guidance with traceable references and a clear “I don't have information on that” response when evidence is missing. Before production, replace synthetic documents with approved company policies, use a production embedding model and tokenizer, run the optional RAGAS evaluation with a configured evaluator, review failures with HR/Legal, and add access control and audit logging. No evaluation scores are fabricated: RAGAS metrics are marked as requiring the optional configured run.

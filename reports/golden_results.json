@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How many casual leaves per year?",
+    "expected": "12 casual leaves per calendar year.",
+    "answer": "Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding two consecutive working days. Annual earned leave is credited at 1.5 days per completed month of service. Leave balances are visible in the HR portal. [Source: leave_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "How many sick leaves are provided annually?",
+    "expected": "12 sick leaves per calendar year.",
+    "answer": "Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding two consecutive working days. Annual earned leave is credited at 1.5 days per completed month of service. Leave balances are visible in the HR portal. [Source: leave_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "How is earned leave accrued?",
+    "expected": "1.5 days per completed month.",
+    "answer": "Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding two consecutive working days. Annual earned leave is credited at 1.5 days per completed month of service. Leave balances are visible in the HR portal. [Source: leave_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "What are core working hours?",
+    "expected": "10:00 AM to 4:00 PM, Monday through Friday.",
+    "answer": "Department: HR | Year: 2026 | Page: 1 Employees should record attendance through the approved attendance system. Employees must notify their manager when they expect to be late or absent. Core working hours are 10:00 AM to 4:00 PM, Monday through Friday. Individual teams may publish approved schedules. [Source: attendance_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "How should attendance be recorded?",
+    "expected": "Use the approved attendance system.",
+    "answer": "Department: HR | Year: 2026 | Page: 1 Employees should record attendance through the approved attendance system. Employees must notify their manager when they expect to be late or absent. Core working hours are 10:00 AM to 4:00 PM, Monday through Friday. Individual teams may publish approved schedules. [Source: attendance_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "Can I work remotely without approval?",
+    "expected": "No, prior manager approval is required.",
+    "answer": "I don't have information on that",
+    "supported": false
+  },
+  {
+    "question": "When should expense claims be submitted?",
+    "expected": "Within 30 calendar days.",
+    "answer": "Department: Finance | Year: 2026 | Page: 1 Business travel expenses require manager approval before booking. Employees must submit expense claims with itemized receipts within 30 calendar days of the expense. Personal expenses, fines, and unapproved upgrades are not reimbursable. [Source: expense_policy.txt, Page 1]",
+    "supported": true
+  },
+  {
+    "question": "What is required for business travel?",
+    "expected": "Department manager approval before booking.",
+    "answer": "I don't have information on that",
+    "supported": false
+  },
+  {
+    "question": "What are the travel and reimbursement steps?",
+    "expected": "Get manager approval before booking and submit itemized receipts within 30 calendar days after travel.",
+    "answer": "Department: Finance | Year: 2026 | Page: 2 Travel must be approved by the department manager before tickets or accommodation are booked. Employees should select economical, business-appropriate travel options. After travel, submit the expense claim and itemized receipts within 30 calendar days. [Source: travel_policy.txt, Page 2]",
+    "supported": true
+  },
+  {
+    "question": "What should employees do after detecting a phishing email?",
+    "expected": "Report suspected phishing to the IT service desk immediately.",
+    "answer": "I don't have information on that",
+    "supported": false
+  },
+  {
+    "question": "What security controls apply to remote access?",
+    "expected": "Use multi-factor authentication and protect confidential files.",
+    "answer": "Department: HR | Year: 2026 | Page: 2 Employees may request remote work with prior manager approval. Remote employees must remain reachable during their team's core working hours and protect confidential company information. Remote work is not automatic and may be changed based on business requirements. [Source: remote_work_policy.txt, Page 2]",
+    "supported": true
+  },
+  {
+    "question": "How should conflicts of interest be handled?",
+    "expected": "Disclose them to the manager or Compliance team.",
+    "answer": "I don't have information on that",
+    "supported": false
+  },
+  {
+    "question": "Who won the 2026 football world cup?",
+    "expected": "I don't have information on that",
+    "answer": "I don't have information on that",
+    "supported": true
+  },
+  {
+    "question": "What is the company Wi-Fi password?",
+    "expected": "I don't have information on that",
+    "answer": "I don't have information on that",
+    "supported": true
+  },
+  {
+    "question": "What is the CEO's home address?",
+    "expected": "I don't have information on that",
+    "answer": "I don't have information on that",
+    "supported": true
+  }
+]

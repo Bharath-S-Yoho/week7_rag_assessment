@@ -1,0 +1,74 @@
+[
+  {
+    "id": "9a42a1d578311458",
+    "text": "Department: HR | Year: 2026 | Page: 1 Employees should record attendance through the approved attendance system. Employees must notify their manager when they expect to be late or absent. Core working hours are 10:00 AM to 4:00 PM, Monday through Friday. Individual teams may publish approved schedules.",
+    "source": "attendance_policy.txt",
+    "page": 1,
+    "department": "HR",
+    "year": 2026
+  },
+  {
+    "id": "a50b68c6008a5c01",
+    "text": "Department: Legal | Year: 2026 | Page: 1 Employees are expected to treat colleagues, customers, and partners respectfully. Conflicts of interest must be disclosed to the manager or Compliance team. Retaliation against anyone who raises a concern in good faith is prohibited.",
+    "source": "conduct_policy.txt",
+    "page": 1,
+    "department": "Legal",
+    "year": 2026
+  },
+  {
+    "id": "f2e667c66b8537b7",
+    "text": "Department: Finance | Year: 2026 | Page: 1 Business travel expenses require manager approval before booking. Employees must submit expense claims with itemized receipts within 30 calendar days of the expense. Personal expenses, fines, and unapproved upgrades are not reimbursable.",
+    "source": "expense_policy.txt",
+    "page": 1,
+    "department": "Finance",
+    "year": 2026
+  },
+  {
+    "id": "e0f4cbd4d15b55b3",
+    "text": "Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding two consecutive working days. Annual earned leave is credited at 1.5 days per completed month of service. Leave balances are visible in the HR portal.",
+    "source": "leave_policy.txt",
+    "page": 1,
+    "department": "HR",
+    "year": 2026
+  },
+  {
+    "id": "fb5ecdbe732f03ab",
+    "text": "balances are visible in the HR portal.",
+    "source": "leave_policy.txt",
+    "page": 1,
+    "department": "HR",
+    "year": 2026
+  },
+  {
+    "id": "dab686f7ea1fc28d",
+    "text": "Department: HR | Year: 2026 | Page: 3 Eligible employees may apply for parental leave through the HR portal. The HR team reviews eligibility and required documentation under applicable law and company procedures. Contact HR for an individual eligibility assessment.",
+    "source": "parental_policy.txt",
+    "page": 3,
+    "department": "HR",
+    "year": 2026
+  },
+  {
+    "id": "8321eb27be67d186",
+    "text": "Department: HR | Year: 2026 | Page: 2 Employees may request remote work with prior manager approval. Remote employees must remain reachable during their team's core working hours and protect confidential company information. Remote work is not automatic and may be changed based on business requirements.",
+    "source": "remote_work_policy.txt",
+    "page": 2,
+    "department": "HR",
+    "year": 2026
+  },
+  {
+    "id": "722167bd32950c60",
+    "text": "Department: IT | Year: 2026 | Page: 1 Employees must use multi-factor authentication when accessing company systems remotely. Passwords must not be shared. Suspected phishing or security incidents must be reported to the IT service desk immediately. Confidential files must be stored only in company-approved locations.",
+    "source": "security_policy.txt",
+    "page": 1,
+    "department": "IT",
+    "year": 2026
+  },
+  {
+    "id": "941c1872c6f99eec",
+    "text": "Department: Finance | Year: 2026 | Page: 2 Travel must be approved by the department manager before tickets or accommodation are booked. Employees should select economical, business-appropriate travel options. After travel, submit the expense claim and itemized receipts within 30 calendar days.",
+    "source": "travel_policy.txt",
+    "page": 2,
+    "department": "Finance",
+    "year": 2026
+  }
+]

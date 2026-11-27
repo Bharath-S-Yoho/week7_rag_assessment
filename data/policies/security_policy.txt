@@ -1,0 +1,5 @@
+Company Policy Handbook — Information Security
+Department: IT | Year: 2026 | Page: 1
+Employees must use multi-factor authentication when accessing company systems remotely.
+Passwords must not be shared. Suspected phishing or security incidents must be reported to the IT service desk immediately.
+Confidential files must be stored only in company-approved locations.

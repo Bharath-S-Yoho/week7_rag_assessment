@@ -1,0 +1,54 @@
+RETURN CODE: 0
+
+TASK 1 — INDEXING / FALLBACK / CONTEXT
+Indexed 9 chunks; idempotent IDs: True
+Q: How many casual leaves per year? 
+A: Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medi
+Q: How many sick leaves are provided? 
+A: Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medi
+Q: When is a medical certificate needed? 
+A: I don't have information on that
+Q: How is earned leave credited? 
+A: Department: HR | Year: 2026 | Page: 1 Employees receive 12 casual leaves per calendar year. Casual leave may be taken for personal reasons with manager approval. Employees receive 12 sick leaves per calendar year. A medi
+Q: What are the core working hours? 
+A: Department: HR | Year: 2026 | Page: 1 Employees should record attendance through the approved attendance system. Employees must notify their manager when they expect to be late or absent. Core working hours are 10:00 AM 
+Q: How soon must expenses be submitted? 
+A: Department: Finance | Year: 2026 | Page: 1 Business travel expenses require manager approval before booking. Employees must submit expense claims with itemized receipts within 30 calendar days of the expense. Personal ex
+Unanswerable: Who won the world cup? => I don't have information on that
+Unanswerable: What is the company stock price? => I don't have information on that
+Unanswerable: Who is the CEO? => I don't have information on that
+Unanswerable: What is the office Wi-Fi password? => I don't have information on that
+Context test k=2: 1 chunks fit in 100 words
+Context test k=5: 1 chunks fit in 100 words
+Context test k=10: 2 chunks fit in 100 words
+
+TASK 2 — ADVANCED RETRIEVAL
+exact questions
+  bm25_search hit@3=1.00
+  vector hit@3=1.00
+  hybrid hit@3=1.00
+  rewritten_hybrid hit@3=1.00
+meaning questions
+  bm25_search hit@3=0.50
+  vector hit@3=0.50
+  hybrid hit@3=0.50
+  rewritten_hybrid hit@3=0.50
+Correct source rank before rerank: [1, 1, 1, 1, 1, 1, 1, 8, 5, 1]
+Correct source rank after rerank: [1, 1, 1, 1, 1, 1, 1, 6, 6, 1]
+Metadata filter: HR/2026 results 5 ; outdated/non-HR results removed: 4
+
+TASK 3 — CITATIONS / HALLUCINATION
+Prompt version 1: flagged unsupported/missing-citation answers=0 (local deterministic demo)
+Prompt version 2: flagged unsupported/missing-citation answers=0 (local deterministic demo)
+Prompt version 3: flagged unsupported/missing-citation answers=0 (local deterministic demo)
+Citation validation: casual leaves per calendar year [{'citation': 'leave_policy.txt, Page 1', 'valid': True}]
+Citation validation: multi-factor authentication [{'citation': 'security_policy.txt, Page 1', 'valid': True}]
+Citation validation: itemized receipts 30 calendar days [{'citation': 'expense_policy.txt, Page 1', 'valid': True}]
+Citation validation: core working hours 10 AM 4 PM [{'citation': 'attendance_policy.txt, Page 1', 'valid': True}]
+Citation validation: conflicts of interest disclosed [{'citation': 'conduct_policy.txt, Page 1', 'valid': True}]
+
+TASK 4 — GOLDEN DATASET / EVALUATION
+Offline proxy: faithfulness=0.67; answer relevancy=not computed; context precision/recall=not computed
+RAGAS metrics require optional model/embedding configuration; see run_ragas.py.
+Worst cases: review reports/golden_results.json; unanswerable queries are intentional abstentions.
+Assessment run complete.
